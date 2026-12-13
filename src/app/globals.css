@@ -2,8 +2,11 @@ body, html {
     margin: 0;
     text-align: center;
     font-size: 1.2em;
+    overflow-x: clip;
 }
 
 section {
     width: 100vw;
+    margin-bottom: 100px;
+    box-sizing: border-box;
 }
