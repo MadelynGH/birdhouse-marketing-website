@@ -17,7 +17,7 @@ function Box({ children }) {
     );
 }
 
-function TooltipButton({ x, y, label, children }) {
+function TooltipButton({ x, y, label, children, size=7 }) {
     const [visible, updateVisible] = useState(false);
 
     return (
@@ -34,18 +34,18 @@ function TooltipButton({ x, y, label, children }) {
                 borderRadius: "15px",
                 border: "1px dashed white",
                 borderBottomLeftRadius: "0",
-                opacity: visible ? "100%" : 0,
+                display: visible ? "block" : "none",
                 transitionDuration: "0.3s"
             }}>
                 <span><b>{label}</b></span>
                 <p>{children}</p>
             </div>
-            <svg width="15" height="15" style={{
+            <svg width={(size * 2) + 1} height={(size * 2) + 1} style={{
                 float: "left",
                 transform: visible ? "scale(1.1)" : null,
                 transitionDuration: "0.3s"
             }} onMouseEnter={() => updateVisible(true)}>
-                <circle cx="7.5" cy="7.5" r="7" stroke="black" strokeWidth="1px" fill="#ccffc8"></circle>
+                <circle cx={size + 0.5} cy={size + 0.5} r={size} stroke="black" strokeWidth="1px" fill="#ccffc8"></circle>
             </svg>
         </div>
     );
@@ -55,7 +55,7 @@ export default function Home() {
     return (
         <>
             <div className={styles.header}>
-                <Image src="/horizontal_logo_lockup.png" width={1024} height={768} alt="The Polynest logo." style={{
+                <Image src="/horizontal_logo_lockup.png" width={1024} height={768} alt="The horizontal Polynest logo." style={{
                     height: "120px",
                     width: "calc(120px*(1024px / 768px))"
                 }} />
@@ -117,8 +117,8 @@ export default function Home() {
                 </div>
                 <div className={styles.is2}>
                     <Image src="/hinges.png" width={1612} height={1650} alt="A real-life photo of our hinges, with an arrow pointing the direction one part could be pushed to snap them together." style={{
-                        height: "50vh",
-                        width: "calc((1612px / 1650px) * 50vh)",
+                        width: "30vw",
+                        height: "calc((1650px / 1612px) * 30vw"
                     }} />
                 </div>
             </section>
@@ -128,13 +128,13 @@ export default function Home() {
                     textAlign: "right"
                 }} className={styles.ts3}>
                     <h4>BIRD-FRIENDLY</h4>
-                    <h1>Ventillation Holes.</h1>
-                    <p>Ventillation holes help prevent overheating.</p>
+                    <h1>Ventilation Holes.</h1>
+                    <p>Ventilation holes help prevent overheating.</p>
                 </div>
                 <div className={styles.is3}>
-                    <Image src="/ventillation_hole.png" width={1894} height={1568} alt="A real-life photo of the ventillation hole on one of our walls, with an annotation indicating that it is 5/8 in in diameter." style={{
-                        height: "50vh",
-                        width: "calc((1894px / 1568px) * 50vh)"
+                    <Image src="/ventilation_hole.png" width={1894} height={1568} alt="A real-life photo of the ventilation hole on one of our walls, with an annotation indicating that it is 5/8 in in diameter." style={{
+                        width: "30vw",
+                        height: "calc((1568px / 1894px) * 30vw"
                     }} />
                 </div>
             </section>
@@ -151,8 +151,8 @@ export default function Home() {
                 </div>
                 <div className={styles.is4}>
                     <Image src="/entry_ridges.png" width={924} height={784} alt="A real-life photo emphasizing the ridges on the entry wall segment of our birdhouse." style={{
-                        height: "50vh",
-                        width: "calc((924px / 784px) * 50vh)"
+                        width: "30vw",
+                        height: "calc((784px / 924px) * 30vw"
                     }} />
                 </div>
             </section>
@@ -168,20 +168,37 @@ export default function Home() {
                     position: "relative",
                     width: "fit-content",
                     height: "fit-content",
-                    border: "1px solid white",
+                    border: "1px dashed white",
                     marginLeft: "auto",
                     marginRight: "auto"
                 }}>
                     <Image src="/nesting_box_black.png" width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
-                        width: "40vw",
-                        height: "calc((5712px / 4284px) * 40vw)"
+                        width: "70vw",
+                        height: "calc((5712px / 4284px) * 70vw)"
                     }} />
+                    <TooltipButton x="50%" y="77%" label="Outer Roof" size={10}>Used as a pretty stereotypical roof.</TooltipButton>
+                    <TooltipButton x="33.8%" y="63.8%" label="Ventilation Hole">Helps prevent overheating.</TooltipButton>
+                    <TooltipButton x="70%" y="63%" label="Inner Roof" size={10}>Helps hold the birdhouse together. You can also store a camera in the "attic."</TooltipButton>
+                    <TooltipButton x="22%" y="59%" label="Hinge">For easy assembly.</TooltipButton>
                     <TooltipButton x="54.5%" y="55.5%" label="Entry Hole">Medium-sized (1.5 in) in this case.</TooltipButton>
-                    <TooltipButton x="33.8%" y="63.8%" label="Ventillation Hole">Helps prevent overheating.</TooltipButton>
+                    <TooltipButton x="55%" y="46%" label="Entry Ridges">So a bird can land without using a traditional perch.</TooltipButton>
+                    <TooltipButton x="33%" y="46%" label="Regular Wall" size={10}>So a bird can land without using a traditional perch.</TooltipButton>
+                    <TooltipButton x="54.5%" y="35%" label="Entry Wall" size={10}>The wall that includes the entry hole and ridges on both sides.</TooltipButton>
                 </div> 
+            </section>
+
+            <section style={{
+                marginBottom: 0,
+                marginTop: "100px"
+            }}>
+                <h1 style={{
+                    color: "#006040"
+                }}>The Original Configurable Birdhouse.</h1>
+                <Image src="/vertical_logo_lockup.png" width={1024} height={768} alt="The vertical Polynest logo." style={{
+                    width: "80vw",
+                    height: "calc((768px / 1024px) * 80vw)"
+                }} />
             </section>
         </>
     );
 }
-
-// 21.5vw, 29.5vw
