@@ -2,11 +2,17 @@
 import styles from "./Home.module.css";
 import Image from "next/image";
 import { useState } from "react";
-import heroImage from "../../public/nesting_box_green.png";
+import entryRidges from "../../public/entry_ridges.png";
+import hinges from "../../public/hinges.png";
+import horizontalLogoLockup from "../../public/horizontal_logo_lockup.png";
+import nestingBoxBlack from "../../public/nesting_box_black.png";
+import nestingBoxGreen from "../../public/nesting_box_green.png";
+import ventilationHole from "../../public/ventilation_hole.png";
+import verticalLogoLockup from "../../public/vertical_logo_lockup.png";
 
 function HeroImage({ rotate }) {
     return (
-        <Image src={heroImage} width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
+        <Image src={nestingBoxGreen} width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
             transform: "rotate(" + rotate + "deg)"
         }} className={styles.heroImage} />
     );
@@ -56,7 +62,7 @@ export default function Home() {
     return (
         <>
             <div className={styles.header}>
-                <Image src="/horizontal_logo_lockup.png" width={1024} height={768} alt="The horizontal Polynest logo." style={{
+                <Image src={horizontalLogoLockup} width={1024} height={768} alt="The horizontal Polynest logo." style={{
                     height: "120px",
                     width: "calc(120px*(1024px / 768px))"
                 }} />
@@ -117,7 +123,7 @@ export default function Home() {
                     <p>Much easier to assemble than your typical birdhouse, don't you think?</p>
                 </div>
                 <div className={styles.is2}>
-                    <Image src="/hinges.png" width={1612} height={1650} alt="A real-life photo of our hinges, with an arrow pointing the direction one part could be pushed to snap them together." style={{
+                    <Image src={hinges} width={1612} height={1650} alt="A real-life photo of our hinges, with an arrow pointing the direction one part could be pushed to snap them together." style={{
                         width: "30vw",
                         height: "calc((1650px / 1612px) * 30vw"
                     }} />
@@ -133,7 +139,7 @@ export default function Home() {
                     <p>Ventilation holes help prevent overheating.</p>
                 </div>
                 <div className={styles.is3}>
-                    <Image src="/ventilation_hole.png" width={1894} height={1568} alt="A real-life photo of the ventilation hole on one of our walls, with an annotation indicating that it is 5/8 in in diameter." style={{
+                    <Image src={ventilationHole} width={1894} height={1568} alt="A real-life photo of the ventilation hole on one of our walls, with an annotation indicating that it is 5/8 in in diameter." style={{
                         width: "30vw",
                         height: "calc((1568px / 1894px) * 30vw"
                     }} />
@@ -151,7 +157,7 @@ export default function Home() {
                     <p>Perches can actually attract/allow predators and are not recommended. But since the birds still need to land, the Polynest has ridges under the entry hole.</p>
                 </div>
                 <div className={styles.is4}>
-                    <Image src="/entry_ridges.png" width={924} height={784} alt="A real-life photo emphasizing the ridges on the entry wall segment of our birdhouse." style={{
+                    <Image src={entryRidges} width={924} height={784} alt="A real-life photo emphasizing the ridges on the entry wall segment of our birdhouse." style={{
                         width: "30vw",
                         height: "calc((784px / 924px) * 30vw"
                     }} />
@@ -173,7 +179,7 @@ export default function Home() {
                     marginLeft: "auto",
                     marginRight: "auto"
                 }}>
-                    <Image src="/nesting_box_black.png" width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
+                    <Image src={nestingBoxBlack} width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
                         width: "70vw",
                         height: "calc((5712px / 4284px) * 70vw)"
                     }} />
@@ -195,7 +201,7 @@ export default function Home() {
                 <h1 style={{
                     color: "#006040"
                 }}>The Original Configurable Birdhouse.</h1>
-                <Image src="/vertical_logo_lockup.png" width={1024} height={768} alt="The vertical Polynest logo." style={{
+                <Image src={verticalLogoLockup} width={1024} height={768} alt="The vertical Polynest logo." style={{
                     width: "80vw",
                     height: "calc((768px / 1024px) * 80vw)"
                 }} />
