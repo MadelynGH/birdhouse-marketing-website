@@ -2,10 +2,11 @@
 import styles from "./Home.module.css";
 import Image from "next/image";
 import { useState } from "react";
+import heroImage from "../../public/nesting_box_green.png";
 
 function HeroImage({ rotate }) {
     return (
-        <Image src="/nesting_box_green.png" width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
+        <Image src={heroImage} width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
             transform: "rotate(" + rotate + "deg)"
         }} className={styles.heroImage} />
     );
