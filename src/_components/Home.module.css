@@ -185,8 +185,21 @@ html {
     flex-flow: row wrap;
     justify-content: space-evenly;
     align-items: center;
-    padding: 50px;
     margin: 0;
+}
+
+.twoColumnSection > div {
+    width: 50vw;
+    padding: 100px;
+    box-sizing: border-box;
+}
+
+.secRevOrder {
+    flex-direction: row-reverse;
+}
+
+.twoColumnSection img {
+    border-radius: 20px;
 }
 
 .bs1 {
@@ -212,18 +225,36 @@ html {
     animation-trigger: --is2 play-forwards;
 }
 
-.ts3 {
-    timeline-trigger-name: --ts3;
+.s3 {
+    timeline-trigger-name: --s3;
     timeline-trigger-source: view();
+}
+
+.ts3 {
     animation: flyInFromRight 0.8s;
-    animation-trigger: --ts3 play-forwards;
+    animation-trigger: --s3 play-forwards;
 }
 
 .is3 {
-    timeline-trigger-name: --is3;
-    timeline-trigger-source: view();
     animation: flyInFromLeft 0.8s;
     animation-delay: 0.8s;
     animation-fill-mode: both;
-    animation-trigger: --is3 play-forwards;
+    animation-trigger: --s3 play-forwards;
+}
+
+.s4 {
+    timeline-trigger-name: --s4;
+    timeline-trigger-source: view();
+}
+
+.ts4 {
+    animation: flyInFromLeft 0.8s;
+    animation-trigger: --s4 play-forwards;
+}
+
+.is4 {
+    animation: flyInFromRight 0.8s;
+    animation-delay: 0.8s;
+    animation-fill-mode: both;
+    animation-trigger: --s4 play-forwards;
 }
