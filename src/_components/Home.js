@@ -5,7 +5,7 @@ import { useState } from "react";
 
 function HeroImage({ rotate }) {
     return (
-        <Image src="/nesting_box_green.png" width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
+        <Image src="@/../public/nesting_box_green.png" width={4284} height={5712} alt="A photo of the Polynest hexagon assembly with a medium entry hole." style={{
             transform: "rotate(" + rotate + "deg)"
         }} className={styles.heroImage} />
     );
