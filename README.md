@@ -2,7 +2,7 @@
 This is a marketing website for my FIRST LEGO League Challenge team's Innovation Project (see https://www.firstinspires.org/programs/fll/), which is a configurable birdhouse. (The volume and hole size can be adjusted so you can configure it based on the bird species you want to attract.)
 
 ## How to Run
-Open up https://madelyngh.github.io/polynest/ in your browser.
+To visit the marketing website, simply open up https://madelyngh.github.io/polynest/ in your browser.
 
 ## How to Use
 Honestly, you're mostly just scrolling through it! It's a marketing website intended to explain our project to people in a hype-ish way. However, there is one interactive-ish section: the "Take a Closer Look" section. Basically, you just hover over a green circle to see its description.
