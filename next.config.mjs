@@ -2,7 +2,7 @@
 const nextConfig = {
   /* config options here */
   output: "export",
-  basePath: "/birdhouse-marketing-website",
+  basePath: "/polynest",
   images: {
     unoptimized: true
   }
